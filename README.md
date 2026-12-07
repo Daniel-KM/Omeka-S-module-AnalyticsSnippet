@@ -72,6 +72,10 @@ two main settings manage the ip of the visitor:
 - privacy of the ip: clear, partial (first 3, 2 or 1 parts kept, the other ones
   set to zero) or anonymous (no ip).
 
+The url paths that should not be tracked, for example the page of the module
+Bot Challenge, can be set in the main settings (one per line, with the same
+syntax as the exception paths of that module).
+
 Some routes may be excluded from tracking, for example a technical page of a
 module, via the key `excluded_routes` of the config. Other modules can append
 their own routes:
