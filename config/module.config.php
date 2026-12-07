@@ -25,6 +25,25 @@ return [
             'analyticssnippet_inline_admin' => '',
             // Position is "body_end" or "head_end" (recommended).
             'analyticssnippet_position' => 'head_end',
+            // Technical pages and machine requests. The images (info.json) and
+            // the files are tracked.
+            'analyticssnippet_excluded_paths' => [
+                '*/atom',
+                '*/rss',
+                '*/sitemap*.xml',
+                '*/suggest',
+                '/access/authorize',
+                '/api',
+                '/api-local',
+                '/bot-challenge',
+                '/create-password',
+                '/forgot-password',
+                '/login',
+                '/logout',
+                '/maintenance',
+                '/oai',
+                '/robots.txt',
+            ],
             // Ips or cidr ranges of the reverse proxies in front of the server.
             // Privacy of the ip sent to the trackers: "clear", "partial_3",
             // "partial_2", "partial_1" or "anonymous".

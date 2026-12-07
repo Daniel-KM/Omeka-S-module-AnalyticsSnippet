@@ -5,6 +5,7 @@ namespace AnalyticsSnippet\Form;
 use Common\Form\Element as CommonElement;
 use Laminas\Form\Element;
 use Laminas\Form\Fieldset;
+use Omeka\Form\Element as OmekaElement;
 
 class SettingsFieldset extends Fieldset
 {
@@ -65,6 +66,19 @@ console.log("Analytics Snippet ready for admin!");
                 'attributes' => [
                     'id' => 'analyticssnippet_position',
                     'value' => 'head_end',
+                ],
+            ])
+            ->add([
+                'name' => 'analyticssnippet_excluded_paths',
+                'type' => OmekaElement\ArrayTextarea::class,
+                'options' => [
+                    'element_group' => 'analytics',
+                    'label' => 'Url paths not to track', // @translate
+                    'info' => 'Url path prefixes without tracking, one per line, for example technical pages. A leading star matches the end of any path, and a star inside matches any characters. Examples: /bot-challenge, /api, */rss, */sitemap-*.xml', // @translate
+                ],
+                'attributes' => [
+                    'id' => 'analyticssnippet_excluded_paths',
+                    'rows' => 5,
                 ],
             ])
             ->add([

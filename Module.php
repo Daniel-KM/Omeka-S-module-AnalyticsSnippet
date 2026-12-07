@@ -117,6 +117,18 @@ class Module extends AbstractModule
             return;
         }
 
+        /** @var \Laminas\Http\PhpEnvironment\Request $request */
+        $request = $services->get('Application')->getMvcEvent()->getRequest();
+        $path = (string) $request->getUri()->getPath();
+        $basePath = (string) $request->getBasePath();
+        if ($basePath !== '' && strpos($path, $basePath) === 0) {
+            $path = substr($path, strlen($basePath));
+        }
+        $excludedPaths = $services->get('Omeka\Settings')->get('analyticssnippet_excluded_paths') ?: [];
+        if (\AnalyticsSnippet\Stdlib\ExcludedPaths::match($path, $excludedPaths)) {
+            return;
+        }
+
         $model = $viewEvent->getParam('model');
         if (is_object($model) && $model instanceof JsonModel) {
             $this->trackCall('json', $viewEvent);
