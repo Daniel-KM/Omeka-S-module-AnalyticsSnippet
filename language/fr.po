@@ -3,8 +3,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-09 00:00+0000\n"
-"PO-Revision-Date: 2026-11-09 00:00+0000\n"
+"POT-Creation-Date: 2026-12-07 00:00+0000\n"
+"PO-Revision-Date: 2026-12-07 00:00+0000\n"
 "Last-Translator: Daniel Berthereau <Daniel.fr@Berthereau.net>\n"
 "Language-Team: \n"
 "Language: fr\n"
@@ -47,7 +47,15 @@ msgstr ""
 "traceurs reçoivent l’ip du proxy pour tous les visiteurs, et un niveau de "
 "confidentialité peut être appliqué. Vérifiez les nouveaux réglages."
 
-#: data/scripts/upgrade.php:82
+#: data/scripts/upgrade.php:75
+msgid ""
+"A new option allows to set the url paths not to track, like the page of the "
+"module Bot Challenge."
+msgstr ""
+"Une nouvelle option permet d’indiquer les chemins d’url sans suivi, comme la "
+"page du module Bot Challenge."
+
+#: data/scripts/upgrade.php:91
 #, php-format
 msgid ""
 "The trusted reverse proxies are now managed in the security section of the "
@@ -72,11 +80,11 @@ msgstr ""
 "{referrer} ; agent utilisateur : {user_agent} ; utilisateur #{user_id} ; ip "
 "{ip})."
 
-#: src/Form/SiteSettingsFieldset.php:11 src/Form/SettingsFieldset.php:11
+#: src/Form/SiteSettingsFieldset.php:11 src/Form/SettingsFieldset.php:12
 msgid "Analytics Snippet"
 msgstr "Analytics Snippet"
 
-#: src/Form/SiteSettingsFieldset.php:14 src/Form/SettingsFieldset.php:14
+#: src/Form/SiteSettingsFieldset.php:14 src/Form/SettingsFieldset.php:15
 msgid "Analytics"
 msgstr "Analytics"
 
@@ -84,35 +92,50 @@ msgstr "Analytics"
 msgid "Code to append to public pages"
 msgstr "Cote à ajouter aux pages publiques"
 
-#: src/Form/SiteSettingsFieldset.php:28 src/Form/SettingsFieldset.php:28
-#: src/Form/SettingsFieldset.php:44
+#: src/Form/SiteSettingsFieldset.php:28 src/Form/SettingsFieldset.php:29
+#: src/Form/SettingsFieldset.php:45
 msgid "Don’t forget to add the tags <script> and </script> for javascript."
 msgstr ""
 "Ne pas oublier d’ajouter les balises <script> et </script> pour le "
 "javascript."
 
-#: src/Form/SiteSettingsFieldset.php:45 src/Form/SettingsFieldset.php:61
+#: src/Form/SiteSettingsFieldset.php:45 src/Form/SettingsFieldset.php:62
 msgid "Before \"</head>\" (recommended)"
 msgstr "Avant \"</head>\" (recommandé)"
 
-#: src/Form/SiteSettingsFieldset.php:46 src/Form/SettingsFieldset.php:62
+#: src/Form/SiteSettingsFieldset.php:46 src/Form/SettingsFieldset.php:63
 msgid "Before \"</body>\""
 msgstr "Avant \"</body>\""
 
-#: src/Form/SettingsFieldset.php:27
+#: src/Form/SettingsFieldset.php:28
 msgid "Code to append to all public pages (overridable in site settings)"
 msgstr ""
 "Code à ajouter aux pages publiques (modifiable dans les paramètres du site)"
 
-#: src/Form/SettingsFieldset.php:43
+#: src/Form/SettingsFieldset.php:44
 msgid "Code to append to admin pages"
 msgstr "Code à ajouter aux pages admin"
 
-#: src/Form/SettingsFieldset.php:75
+#: src/Form/SettingsFieldset.php:76
+msgid "Url paths not to track"
+msgstr "Chemins d’url sans suivi"
+
+#: src/Form/SettingsFieldset.php:77
+msgid ""
+"Url path prefixes without tracking, one per line, for example technical "
+"pages. A leading star matches the end of any path, and a star inside matches "
+"any characters. Examples: /bot-challenge, /api, */rss, */sitemap-*.xml"
+msgstr ""
+"Préfixes de chemins d’url sans suivi, un par ligne, par exemple des pages "
+"techniques. Une étoile au début correspond à la fin de n’importe quel "
+"chemin, et une étoile au milieu à n’importe quels caractères. Exemples : /"
+"bot-challenge, /api, */rss, */sitemap-*.xml"
+
+#: src/Form/SettingsFieldset.php:89
 msgid "Privacy of the ip sent to the trackers (server side tracking)"
 msgstr "Confidentialité de l’ip envoyée aux traceurs (suivi côté serveur)"
 
-#: src/Form/SettingsFieldset.php:76
+#: src/Form/SettingsFieldset.php:90
 msgid ""
 "Apply to the trackers that send the visits from the server, like Matomo with "
 "a token or Google. The masked parts are set to zero. The tracker may "
@@ -122,23 +145,23 @@ msgstr ""
 "Matomo avec un jeton ou Google. Les parties masquées sont mises à zéro. Le "
 "traceur peut aussi anonymiser les ip."
 
-#: src/Form/SettingsFieldset.php:78
+#: src/Form/SettingsFieldset.php:92
 msgid "Clear ip"
 msgstr "Ip en clair"
 
-#: src/Form/SettingsFieldset.php:79
+#: src/Form/SettingsFieldset.php:93
 msgid "Partial ip (first 3 parts)"
 msgstr "Ip partielle (3 premières parties)"
 
-#: src/Form/SettingsFieldset.php:80
+#: src/Form/SettingsFieldset.php:94
 msgid "Partial ip (first 2 parts)"
 msgstr "Ip partielle (2 premières parties)"
 
-#: src/Form/SettingsFieldset.php:81
+#: src/Form/SettingsFieldset.php:95
 msgid "Partial ip (first part)"
 msgstr "Ip partielle (première partie)"
 
-#: src/Form/SettingsFieldset.php:82
+#: src/Form/SettingsFieldset.php:96
 msgid "Anonymous (no ip)"
 msgstr "Anonyme (sans ip)"
 

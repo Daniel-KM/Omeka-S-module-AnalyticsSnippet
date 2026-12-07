@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-09 00:00+0000\n"
+"POT-Creation-Date: 2026-12-07 00:00+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -44,7 +44,13 @@ msgid ""
 "Check the new settings."
 msgstr ""
 
-#: data/scripts/upgrade.php:82
+#: data/scripts/upgrade.php:75
+msgid ""
+"A new option allows to set the url paths not to track, like the page of the "
+"module Bot Challenge."
+msgstr ""
+
+#: data/scripts/upgrade.php:91
 #, php-format
 msgid ""
 "The trusted reverse proxies are now managed in the security section of the "
@@ -62,11 +68,11 @@ msgid ""
 "agent: {user_agent}; user #{user_id}; ip {ip})."
 msgstr ""
 
-#: src/Form/SiteSettingsFieldset.php:11 src/Form/SettingsFieldset.php:11
+#: src/Form/SiteSettingsFieldset.php:11 src/Form/SettingsFieldset.php:12
 msgid "Analytics Snippet"
 msgstr ""
 
-#: src/Form/SiteSettingsFieldset.php:14 src/Form/SettingsFieldset.php:14
+#: src/Form/SiteSettingsFieldset.php:14 src/Form/SettingsFieldset.php:15
 msgid "Analytics"
 msgstr ""
 
@@ -74,54 +80,65 @@ msgstr ""
 msgid "Code to append to public pages"
 msgstr ""
 
-#: src/Form/SiteSettingsFieldset.php:28 src/Form/SettingsFieldset.php:28
-#: src/Form/SettingsFieldset.php:44
+#: src/Form/SiteSettingsFieldset.php:28 src/Form/SettingsFieldset.php:29
+#: src/Form/SettingsFieldset.php:45
 msgid "Don’t forget to add the tags <script> and </script> for javascript."
 msgstr ""
 
-#: src/Form/SiteSettingsFieldset.php:45 src/Form/SettingsFieldset.php:61
+#: src/Form/SiteSettingsFieldset.php:45 src/Form/SettingsFieldset.php:62
 msgid "Before \"</head>\" (recommended)"
 msgstr ""
 
-#: src/Form/SiteSettingsFieldset.php:46 src/Form/SettingsFieldset.php:62
+#: src/Form/SiteSettingsFieldset.php:46 src/Form/SettingsFieldset.php:63
 msgid "Before \"</body>\""
 msgstr ""
 
-#: src/Form/SettingsFieldset.php:27
+#: src/Form/SettingsFieldset.php:28
 msgid "Code to append to all public pages (overridable in site settings)"
 msgstr ""
 
-#: src/Form/SettingsFieldset.php:43
+#: src/Form/SettingsFieldset.php:44
 msgid "Code to append to admin pages"
 msgstr ""
 
-#: src/Form/SettingsFieldset.php:75
+#: src/Form/SettingsFieldset.php:76
+msgid "Url paths not to track"
+msgstr ""
+
+#: src/Form/SettingsFieldset.php:77
+msgid ""
+"Url path prefixes without tracking, one per line, for example technical "
+"pages. A leading star matches the end of any path, and a star inside matches "
+"any characters. Examples: /bot-challenge, /api, */rss, */sitemap-*.xml"
+msgstr ""
+
+#: src/Form/SettingsFieldset.php:89
 msgid "Privacy of the ip sent to the trackers (server side tracking)"
 msgstr ""
 
-#: src/Form/SettingsFieldset.php:76
+#: src/Form/SettingsFieldset.php:90
 msgid ""
 "Apply to the trackers that send the visits from the server, like Matomo with "
 "a token or Google. The masked parts are set to zero. The tracker may "
 "anonymize the ips too."
 msgstr ""
 
-#: src/Form/SettingsFieldset.php:78
+#: src/Form/SettingsFieldset.php:92
 msgid "Clear ip"
 msgstr ""
 
-#: src/Form/SettingsFieldset.php:79
+#: src/Form/SettingsFieldset.php:93
 msgid "Partial ip (first 3 parts)"
 msgstr ""
 
-#: src/Form/SettingsFieldset.php:80
+#: src/Form/SettingsFieldset.php:94
 msgid "Partial ip (first 2 parts)"
 msgstr ""
 
-#: src/Form/SettingsFieldset.php:81
+#: src/Form/SettingsFieldset.php:95
 msgid "Partial ip (first part)"
 msgstr ""
 
-#: src/Form/SettingsFieldset.php:82
+#: src/Form/SettingsFieldset.php:96
 msgid "Anonymous (no ip)"
 msgstr ""
