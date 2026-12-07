@@ -67,6 +67,15 @@ if (version_compare($oldVersion, '3.4.7', '<')) {
     $messenger->addWarning($message);
 }
 
+if (version_compare($oldVersion, '3.4.9', '<')) {
+    if ($settings->get('analyticssnippet_excluded_paths') === null) {
+        $settings->set('analyticssnippet_excluded_paths', $this->getModuleConfig('settings')['analyticssnippet_excluded_paths']);
+    }
+    $messenger->addSuccess(new PsrMessage(
+        'A new option allows to set the url paths not to track, like the page of the module Bot Challenge.' // @translate
+    ));
+}
+
 // The trusted proxies are managed in the main settings (module Common): merge
 // the list of the module into it.
 $moduleTrustedProxies = $settings->get('analyticssnippet_trusted_proxies');
